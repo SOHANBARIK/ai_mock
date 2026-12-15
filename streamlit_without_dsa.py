@@ -147,7 +147,7 @@ with st.sidebar:
             # Initialize dynamic LLM based on slider
             st.session_state.llm = ChatGroq(
                 temperature=interview_style, 
-                model_name="llama-3.3-70b-versatile", 
+                model_name="openai/gpt-oss-120b", 
                 api_key=GROQ_API_KEY
             )
             
