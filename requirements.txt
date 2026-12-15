@@ -10,3 +10,4 @@ pypdf
 python-dotenv
 edge-tts
 requests
+gTTS
