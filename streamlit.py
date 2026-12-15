@@ -136,7 +136,7 @@ with st.sidebar:
             st.session_state.latest_audio = None
             st.session_state.is_dsa_mode = False
             
-            st.session_state.llm = ChatGroq(temperature=interview_style, model_name="llama-3.3-70b-versatile", api_key=GROQ_API_KEY)
+            st.session_state.llm = ChatGroq(temperature=interview_style, model_name="openai/gpt-oss-120b", api_key=GROQ_API_KEY)
             
             docs = st.session_state.vector_store.similarity_search(target_role, k=3)
             context = "\n".join([doc.page_content for doc in docs])
